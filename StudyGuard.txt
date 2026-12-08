@@ -1,7 +1,7 @@
 ! #################################################################
 ! TITLE: Ultimate StudyGuard Blocklist (Games & Distractions)
 ! DESCRIPTION: AdGuard-compatible list to restrict gaming portals, block sandbox ecosystems, and prevent proxy bypasses.
-! LAST UPDATED: 2026-11-27
+! LAST UPDATED: 2026-12-08
 ! #################################################################
 
 
@@ -415,3 +415,14 @@
 ||thisissand.com^
 ||window-swap.com^
 ||withgoogle.com^
+
+! --- Yandex Games & Big-Tech Game Portals ---
+||games.yandex.*^
+||yandex.*/games^
+||yandexgames.com^
+||playhop.com^
+||https://msn.com^
+||https://msn.com^
+||crazygames.*^
+||poki.*^
+||gamesnacks.com^
