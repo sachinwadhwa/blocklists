@@ -421,8 +421,6 @@
 ||yandex.*/games^
 ||yandexgames.com^
 ||playhop.com^
-||https://msn.com^
-||https://msn.com^
 ||crazygames.*^
 ||poki.*^
 ||gamesnacks.com^
