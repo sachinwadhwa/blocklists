@@ -136,6 +136,7 @@
 ||gamejolt.com^
 ||games-4-free.co.uk^
 ||games.co.uk^
+||games.yandex.*^
 ||games2rule.com^
 ||gamesgames.com^
 ||gameslol.net^
@@ -157,7 +158,9 @@
 ||webgames.io^
 ||weeklyarcade.games^
 ||y3.com^
+||yandexgames.com^
 ||zapgames.io^
+||zone.msn.com^
 
 ! --- Classic Web Gaming Networks ---
 ||addictinggames.com^
@@ -415,12 +418,3 @@
 ||thisissand.com^
 ||window-swap.com^
 ||withgoogle.com^
-
-! --- Yandex Games & Big-Tech Game Portals ---
-||games.yandex.*^
-||yandex.*/games^
-||yandexgames.com^
-||playhop.com^
-||crazygames.*^
-||poki.*^
-||gamesnacks.com^
